@@ -24,9 +24,12 @@ export default function App() {
 
   return (
     <>
+    <header className="site-header">
+    <div class="logo">MELISSA OSHEROFF</div>
+    </header>
     <header className="topbar">
         <div className="topbar-inner">
-         <Link to="/" className="brand-name"> Melissa Osheroff </Link>
+         {/* <Link to="/" className="brand-name"> Melissa Osheroff </Link> */}
            <nav className="topnav" aria-label="Primary navigation">
 
           <Link to="/" className="nav-link home-link">
@@ -36,7 +39,7 @@ export default function App() {
           {navItems.map((item) => (
             <a
               key={item.label}
-              href={`/${item.href}`}
+              href={`/melissa-portfolio/${item.href}`}
               className="nav-link"
             >
               {item.label}

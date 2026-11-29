@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Me from '../assets/me.jpg'
+import Me from '../assets/me3.jpeg'
 import { BsGithub } from 'react-icons/bs'
 import { FaLinkedin, FaMapMarkerAlt, FaEnvelope, FaCheck } from 'react-icons/fa'
 import { BiSpreadsheet } from 'react-icons/bi'
@@ -24,61 +24,59 @@ import sigInt from '../assets/SigInt.png'
 
 const education = [
   {
-    degree: "Bachelor's Degree",
-    field: 'Bioengineering & Bioinformatics',
-    school: 'University of California, San Diego',
+    // degree: "Bachelor's Degree",
+    field: 'B.S. Bioengineering & Bioinformatics',
+    school: 'UC San Diego',
     year: '2020-2024',
-    details: 'Developed computer science algorithms to life science problems.',
+    // details: 'Developed computer science algorithms to life science problems.',
   },
   {
-    degree: "Master's Degree",
-    field: 'Electrical & Computer Engineering',
-    school: 'University of California, Santa Barbara',
+    // degree: "Master's Degree",
+    field: 'M.S. Electrical & Computer Engineering',
+    school: 'UC Santa Barbara',
     year: '2025-2027',
-    details: 'Studying in machine learning, signal processing, & stochastic processes.',
+    // details: 'Studying in machine learning, signal processing, & stochastic processes.',
   },
 ]
 
 const industryExperience = [
   {
-    period: 'Jun 2026 – Sep 2026',
-    role: 'AI Agent Developer Intern',
-    company: 'BioMarin',
+    period: '2026',
+    role: 'Agent Development Intern',
+    company: 'BIOMARIN',
     location: 'Novato, CA',
-    summary: 'Developed AI-powered workflows for technical operations on the Systems, Process, & Delivery Team.',
+    
     highlights: [
-      'Built and refined Microsoft Copilot agents for document intake, knowledge retrieval, and technical writing support across operational workflows.',
-      'Worked with cross-functional stakeholders to define use cases, validate performance, and shape deployment-ready AI solutions.',
+      'Built data-backed solutions for manufacturing bottlenecks using Microsoft Copilot Studio, PowerBI, and Microsoft Fabric on the Systems Team.' ,
+      "Documented and designed a Copilot Agent that used APIs and internal connectors to personalize technical writing onboarding.",
     ],
   },
   {
-    period: 'Jun 2024 – Sep 2024',
+    period: '2024',
     role: 'Software Engineering Intern',
-    company: 'Codex Health',
+    company: 'CODEX HEALTH',
     location: 'Palo Alto, CA',
-    summary: 'Implemented health-tech backend APIs and architecture decisions to support clinician-facing digital tools.',
     highlights: [
       'Designed YAML API specifications and implemented Go endpoints for patient data transfer between GCP services and the UI.',
-      'Documented infrastructure decisions through ADRs and contributed to code reviews, pull requests, and demo-ready product work.',
+      'Documented infrastructure decisions through Architectual Decision Records and contributed to code reviews, pull requests, and demo-ready product work.',
     ],
   },
   {
-    period: 'Jun 2023 – Sep 2023',
+    period: '2023',
     role: 'Software Engineering Intern',
-    company: 'Codex Health',
+    company: 'CODEX HEALTH',
     location: 'Palo Alto, CA',
-    summary: 'Built and supported patient-facing digital workflows for clinical data collection and software iteration in a startup environment.',
     highlights: [
       'Created four Go APIs used by 110+ diabetic patients to record and deliver data to clinicians in real time.',
       'Improved code reliability through unit tests, refactors, and data migration support during agile product development.',
     ],
   },
   {
-    period: 'Jan 2023 – Aug 2023',
+    period: '2023',
     role: 'Data Engineering Intern',
-    company: 'Surgalign Spine',
+    company: 'SURGALIGN SPINE',
     location: 'San Diego, CA',
-    summary: 'Developed data analysis and visualization tools to support AI and image-quality workflows in healthcare technology.',
+    
     highlights: [
       'Built Python and Streamlit dashboards to visualize MRI and CT quality metrics and identify low-quality datasets in the AI pipeline.',
       'Used a Random Forest classifier to achieve 89% accuracy on image classification tasks and improve data quality evaluation.',
@@ -88,33 +86,33 @@ const industryExperience = [
 
 const researchExperience = [
   {
-    period: 'Feb 2025 – Mar 2026',
+    period: '2026',
     role: 'Research Intern',
-    company: 'Price Lab, Buck Institute',
+    company: 'BUCK INSTITUTE',
     location: 'Novato, CA',
-    summary: 'Expanded a biology-focused AI interface and built analytical tools to study health predictors and intervention effects.',
+   
     highlights: [
       'Developed TypeScript frontend features and FastAPI endpoints for a multimodal biology AI platform and RAG-based workflows.',
       'Used OLS regression and Python pipelines to identify key genetic predictors of health outcomes and support predictive intervention work.',
     ],
   },
   {
-    period: 'Jan 2025 – Jul 2025',
+    period: '2025',
     role: 'Research Intern',
-    company: 'Neuroscape, UCSF',
+    company: 'NEUROSCAPE',
     location: 'San Francisco, CA',
-    summary: 'Preprocessed multimodal sensor data and built synchronization pipelines to support emotion-research modeling.',
+    
     highlights: [
       'Designed MATLAB and Python pipelines to clean and align data from 150+ sensors, improving the usable dataset for downstream analysis.',
       'Developed anomaly detection and timing-correction scripts that increased the reliability of EEG and photodiode synchronization.',
     ],
   },
   {
-    period: 'Jun 2022 – Dec 2022',
+    period: '2022',
     role: 'Research Assistant',
-    company: 'Majithia Lab, UCSD',
+    company: 'UC SAN DIEGO',
     location: 'San Diego, CA',
-    summary: 'Applied machine learning and computational methods to study biomedical patterns and health-related data structures.',
+    
     highlights: [
       'Used KNN and K-means to identify distinct archetypes of blood sugar rhythms and evaluate biological data distinctiveness.',
       'Built a Python data retrieval pipeline to fetch gene-region data from HuGe BioIndex APIs for analysis workflows.',
@@ -125,20 +123,20 @@ const researchExperience = [
 const projects = [
   {
     title: 'Catastrophic Foregetting in RNN',
-    description: 'Observing bifuracations when learning unique tasks.',
+    description: 'Observing changes in dynamical representations in RNN trained on sequential tasks.',
     tech: [], //'Pytorch', 'ML'
     link: '/catastrophic-forgetting',
     githubLink: 'https://github.com/Mosherof/When-to-Reuse',
     pic: cataImage
   },
-  {
-    title: 'Modeling Biological Circuits',
-    description: 'Recreating biological feedback loops.',
-    tech: [], //'MATLAB', 'Bioinformatics'
-    link: '/biological-circuits',
-    githubLink: '#',
-    pic:ozempic
-  },
+  // {
+  //   title: 'Modeling Biological Circuits',
+  //   description: 'Recreating biological feedback loops.',
+  //   tech: [], //'MATLAB', 'Bioinformatics'
+  //   link: '/biological-circuits',
+  //   githubLink: '#',
+  //   pic:ozempic
+  // },
     {
     title: 'Signal Modulation Classification Using CNNs',
     description: '',
@@ -162,22 +160,22 @@ const projects = [
   //   githubLink: '#',
   //   pic:
   // },
-      {
-    title: 'Agentic AI for Accelerated Deliveries',
-    description: '',
-    tech: [], //'ML', 'Agents'
-    link: '/agentic-ai',
-    githubLink: '#',
-    pic: process
-  },
-      {
-    title: 'Gap Analysis for Logitudinal BioMetrics',
-    description: '',
-    tech: [], //'Python', 'Machine Learning', 'Data Analysis', 'Evaluations'
-    link: '/gap-analysis',
-    // githubLink: '#',
-    pic: Gap
-  },
+      // {
+  //   title: 'Agentic AI for Accelerated Deliveries',
+  //   description: '',
+  //   tech: [], //'ML', 'Agents'
+  //   link: '/agentic-ai',
+  //   githubLink: '#',
+  //   pic: process
+  // },
+      // {
+  //   title: 'Gap Analysis for Logitudinal BioMetrics',
+  //   description: '',
+  //   tech: [], //'Python', 'Machine Learning', 'Data Analysis', 'Evaluations'
+  //   link: '/gap-analysis',
+  //   // githubLink: '#',
+  //   pic: Gap
+  // },
   //     {
   //   title: 'Building FAST APIs for Healthspan RAG Pipelines',
   //   description: '',
@@ -194,28 +192,28 @@ const projects = [
   //   githubLink: '#',
   //   pic:
   // },
-  {
-    title: 'Med-Dash',
-    description: '',
-    tech: [], //'React', 'TypeScript', 'Data Cleaning', 'Python'
-    link: '',
-    githubLink: 'https://github.com/Mosherof/med-dash-bioe',
-    pic:MedDash
-  },
+  // {
+  //   title: 'Med-Dash',
+  //   description: '',
+  //   tech: [], //'React', 'TypeScript', 'Data Cleaning', 'Python'
+  //   link: '',
+  //   githubLink: 'https://github.com/Mosherof/med-dash-bioe',
+  //   pic:MedDash
+  // },
   {
     title: 'Emosense',
     description: '',
     tech: [], //'MATLAB', 'Python', 'Time Series Allignment', 'Sensor Data'
-    link: '',
-    githubLink: 'https://github.com/Mosherof/emosense',
+    link: 'https://www.biorxiv.org/content/10.64898/2026.10.23.761434v1',
+    // githubLink: 'https://github.com/Mosherof/emosense',
     pic:neuroscape
   },
 ]
 
 function Home() {
   const [count, setCount] = useState(0)
-  const orderedIndustryExperience = [...industryExperience].reverse()
-  const orderedResearchExperience = [...researchExperience].reverse()
+  const orderedIndustryExperience = [...industryExperience]
+  const orderedResearchExperience = [...researchExperience]
 
   useEffect(() => {
     if (window.location.hash) {
@@ -230,22 +228,21 @@ function Home() {
   return (
     <>
       <section id="home">  
-        <h1>Home</h1>
+        <h1>BIOGRAPHY</h1>
         <div className="intro-row">
           <div className="profile-image-wrap">
             <img src={Me} alt="Melissa" className="profile-photo" />
           </div>
           <div className="intro-copy">
             <p>
-              I build safe, scalable, & interdisciplinary AI tools that advance human wellness. My experience includes designing end-to-end digital pipelines, from data intake to user-friendly dashboards. Upon completing my master's degree in 2027, I will drive biotechnology innovation as an ML, research, or systems engineer. This website serves as a vast collection of my experiences, projects, skills, & interests.
-
+              California-based engineer, interested in progressing the life sciences with signal processing and machine learning. 
             </p>
-             <div className="meta-tags">
-              <span className="meta-tag"><FaMapMarkerAlt className="meta-icon" /> Goleta, CA</span>
-              <span className="meta-tag"><FaEnvelope className="meta-icon" /> MeOsheroff@ucsb.edu</span>
-              <span className="meta-tag"><FaCheck className="meta-icon" /> Open to collaboration</span>
-            </div>
-
+            <br></br>
+             <p>
+              Experienced building software and data visualizations professionally and academically, with additional educational training in hardware.
+             </p>
+             <br></br>
+            
           </div>
         </div>
        
@@ -253,17 +250,17 @@ function Home() {
       </section>
 
       <section id="industry">
-        <h1>Industry Experience</h1>
-        <ExperienceTimeline entries={orderedIndustryExperience} />
+        <h1>INDUSTRY EXPERIENCE</h1>
+        <ExperienceTimeline entries={orderedIndustryExperience} color="timeline-marker"/>
       </section>
 
       <section id="research">
-        <h1>Research Experience</h1>
-        <ExperienceTimeline entries={orderedResearchExperience} />
+        <h1>RESEARCH EXPERIENCE</h1>
+        <ExperienceTimeline entries={orderedResearchExperience} color="aa"/>
       </section>
 
       <section id="projects">
-        <h1>Projects</h1>
+        <h1>PROJECTS</h1>
         <div className="projects">
           {projects.map((project) => (
             <ProjectCard key={project.title} {...project} />
@@ -272,11 +269,10 @@ function Home() {
       </section>
 
       <section id="education" className="education-section">
-        <h1>Education</h1>
+        <h3>EDUCATION</h3>
         <div className="education-grid">
           {education.map((item) => (
             <article key={item.degree} className="education-card">
-              <div className="education-badge">{item.degree}</div>
               <h3>{item.field}</h3>
               <p className="education-school">{item.school}</p>
               <p className="education-year">{item.year}</p>
@@ -289,10 +285,18 @@ function Home() {
 
 
       <section id="connect" className="next-steps" aria-label="Connect with Melissa">
+                  <h2>Let's Connect!</h2>
+         <p>
+              EMAIL: meosheroff@ucsb.edu <br></br>
+              LINKEDIN: <a href="https://www.linkedin.com/in/melissaosheroff/" target="_blank">melissaosheroff </a> <br></br>
+              GITHUB: <a href="https://github.com/Mosherof" target="_blank"> mosherof</a> <br></br>
+              RESUME: <a href="https://drive.google.com/file/d/1N8Lpl-OH1TEq7q3bnsLU5X35h6PVAFIJ/view?usp=sharing" target="_blank">HERE</a>
+             </p>
+
       
-          <h2>Let's Connect!</h2>
+
           {/* <p>Keep in touch for potential opportunities!</p> */}
-          <ul>
+          {/* <ul>
             <li>
               <a href="https://github.com/Mosherof" target="_blank">
                 <BsGithub size={30} color="#24292e" />
@@ -311,12 +315,12 @@ function Home() {
                 Resume
               </a>
             </li>
-          </ul>
+          </ul> */}
    
       </section>
 
 
-      <section id="spacer"></section>
+
     </>
   )
 }
